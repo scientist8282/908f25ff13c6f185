@@ -1,0 +1,365 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.40,0:00:03.60,Default,,0,0,0,,Water...
+Dialogue: 0,0:00:04.68,0:00:05.88,Default,,0,0,0,,Earth...
+Dialogue: 0,0:00:06.56,0:00:07.80,Default,,0,0,0,,Fire...
+Dialogue: 0,0:00:08.48,0:00:09.76,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.56,0:00:13.64,Default,,0,0,0,,Long ago, the four nations\Nlived together in harmony.
+Dialogue: 0,0:00:14.52,0:00:18.28,Default,,0,0,0,,Then everything changed\Nwhen the fire nation attacked.
+Dialogue: 0,0:00:18.60,0:00:22.64,Default,,0,0,0,,Only the Avatar, master of\Nall four elements, could stop them.
+Dialogue: 0,0:00:22.72,0:00:24.40,Default,,0,0,0,,But when the world\Nneeded him most
+Dialogue: 0,0:00:24.48,0:00:26.28,Default,,0,0,0,,he vanished.
+Dialogue: 0,0:00:26.36,0:00:29.80,Default,,0,0,0,,100 years passed and my brother\Nand I discovered the new Avatar
+Dialogue: 0,0:00:29.88,0:00:31.44,Default,,0,0,0,,an Airbender named Aang.
+Dialogue: 0,0:00:31.52,0:00:33.76,Default,,0,0,0,,And although his airbending\Nskills are great
+Dialogue: 0,0:00:33.84,0:00:36.12,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:36.20,0:00:37.16,Default,,0,0,0,,Oof.
+Dialogue: 0,0:00:37.28,0:00:41.12,Default,,0,0,0,,But I believe Aang\Ncan save the world.
+Dialogue: 0,0:00:48.52,0:00:52.20,Default,,0,0,0,,You're looking at the only Waterbender\Nin the whole south pole.
+Dialogue: 0,0:00:52.96,0:00:56.12,Default,,0,0,0,,This ship has haunted my tribe\Nsince gran-gran was a little girl.
+Dialogue: 0,0:00:56.20,0:00:59.44,Default,,0,0,0,,It was part of\Nthe Fire Nation's first attack.
+Dialogue: 0,0:00:59.52,0:01:02.60,Default,,0,0,0,,The legends say the moon\Nwas the first Waterbender.
+Dialogue: 0,0:01:02.84,0:01:04.84,Default,,0,0,0,,Our ancestors saw how it\Npushed and pulled the tides
+Dialogue: 0,0:01:04.92,0:01:07.00,Default,,0,0,0,,and learned how to\Ndo it themselves.
+Dialogue: 0,0:01:07.08,0:01:10.04,Default,,0,0,0,,I've always noticed\Nmy waterbending is stronger at night.
+Dialogue: 0,0:01:12.68,0:01:13.88,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:01:13.96,0:01:16.00,Default,,0,0,0,,I'm making my own water.
+Dialogue: 0,0:01:34.72,0:01:37.44,Default,,0,0,0,,Suddenly, they heard something\Ndown the hall, in the dark.
+Dialogue: 0,0:01:38.20,0:01:41.24,Default,,0,0,0,,♪Ooh... ♪
+Dialogue: 0,0:01:41.80,0:01:44.24,Default,,0,0,0,,It came into the torchlight.
+Dialogue: 0,0:01:44.88,0:01:48.48,Default,,0,0,0,,And they knew the blade\Nof Wing-fun was haunted!
+Dialogue: 0,0:01:54.20,0:01:57.44,Default,,0,0,0,,I think I liked "The Man\NWith a Sword for a Hand" better.
+Dialogue: 0,0:01:57.52,0:02:00.16,Default,,0,0,0,,Water tribe slumber parties\Nmust stink.
+Dialogue: 0,0:02:00.68,0:02:02.16,Default,,0,0,0,,No, wait, I've got one.
+Dialogue: 0,0:02:02.24,0:02:04.52,Default,,0,0,0,,And this is a true southern\NWater tribe story.
+Dialogue: 0,0:02:04.80,0:02:06.48,Default,,0,0,0,,Is this one of those\N"a friend of my cousin
+Dialogue: 0,0:02:06.56,0:02:09.04,Default,,0,0,0,,knew some guy that\Nthis happened to" story?
+Dialogue: 0,0:02:09.32,0:02:11.64,Default,,0,0,0,,No, it happened to Mom.
+Dialogue: 0,0:02:14.40,0:02:16.48,Default,,0,0,0,,One winter, when Mom was a girl
+Dialogue: 0,0:02:16.56,0:02:19.28,Default,,0,0,0,,a snowstorm buried\Nthe whole village for weeks.
+Dialogue: 0,0:02:19.36,0:02:23.44,Default,,0,0,0,,A month later, mom realized she hadn't\Nseen her friend Nini since the storm.
+Dialogue: 0,0:02:23.52,0:02:26.52,Default,,0,0,0,,So Mom and some others\Nwent to check on Nini's family.
+Dialogue: 0,0:02:26.60,0:02:28.56,Default,,0,0,0,,When they got there,\Nno one was home.
+Dialogue: 0,0:02:28.64,0:02:31.12,Default,,0,0,0,,Just a fire\Nflickering in the fireplace.
+Dialogue: 0,0:02:31.20,0:02:33.08,Default,,0,0,0,,While the men\Nwent out to search
+Dialogue: 0,0:02:33.16,0:02:34.56,Default,,0,0,0,,Mom stayed in the house.
+Dialogue: 0,0:02:34.64,0:02:37.52,Default,,0,0,0,,When she was alone,\Nshe heard a voice.
+Dialogue: 0,0:02:37.60,0:02:42.00,Default,,0,0,0,,"It's so cold,\Nand I can't get warm."
+Dialogue: 0,0:02:42.08,0:02:45.12,Default,,0,0,0,,Mom turned and saw\NNini standing by the fire.
+Dialogue: 0,0:02:45.20,0:02:47.52,Default,,0,0,0,,She was blue,\Nlike she was frozen.
+Dialogue: 0,0:02:47.60,0:02:51.32,Default,,0,0,0,,Mom ran outside for help,\Nbut when every one came back
+Dialogue: 0,0:02:51.40,0:02:53.16,Default,,0,0,0,,Nini was gone.
+Dialogue: 0,0:02:53.44,0:02:54.88,Default,,0,0,0,,Where'd she go?
+Dialogue: 0,0:02:55.28,0:02:56.60,Default,,0,0,0,,No one knows.
+Dialogue: 0,0:02:56.68,0:02:59.24,Default,,0,0,0,,Nini's house stands empty\Nto this day.
+Dialogue: 0,0:02:59.32,0:03:02.12,Default,,0,0,0,,But sometimes, people see smoke\Ncoming up from the chimney
+Dialogue: 0,0:03:02.20,0:03:05.56,Default,,0,0,0,,like little Nini is still\Ntrying to get warm.
+Dialogue: 0,0:03:08.84,0:03:10.40,Default,,0,0,0,,Wait.
+Dialogue: 0,0:03:10.48,0:03:12.48,Default,,0,0,0,,Guys, did you hear that?
+Dialogue: 0,0:03:12.76,0:03:16.00,Default,,0,0,0,,I hear people under the mountain,\Nand they're screaming.
+Dialogue: 0,0:03:17.24,0:03:18.96,Default,,0,0,0,,Pft, nice try.
+Dialogue: 0,0:03:19.32,0:03:22.04,Default,,0,0,0,,No, I'm serious,\NI hear something.
+Dialogue: 0,0:03:22.12,0:03:25.12,Default,,0,0,0,,You're probably just\Njumpy from the ghost stories.
+Dialogue: 0,0:03:25.76,0:03:27.44,Default,,0,0,0,,It just stopped.
+Dialogue: 0,0:03:27.52,0:03:29.56,Default,,0,0,0,,All right, now\NI'm getting scared.
+Dialogue: 0,0:03:29.96,0:03:31.32,Default,,0,0,0,,Hello, children.
+Dialogue: 0,0:03:35.72,0:03:38.80,Default,,0,0,0,,Sorry to frighten you,\Nmy name is Hama.
+Dialogue: 0,0:03:38.88,0:03:42.72,Default,,0,0,0,,You children shouldn't be out in\Nthe forest by yourselves at night.
+Dialogue: 0,0:03:43.00,0:03:46.44,Default,,0,0,0,,I have an inn nearby,\Nwhy don't you come back there
+Dialogue: 0,0:03:46.52,0:03:48.56,Default,,0,0,0,,for some spiced tea and warm beds?
+Dialogue: 0,0:03:49.36,0:03:51.12,Default,,0,0,0,,Yes, please.
+Dialogue: 0,0:03:58.12,0:04:00.92,Default,,0,0,0,,Thanks for letting us stay here tonight,\Nyou have a lovely inn.
+Dialogue: 0,0:04:01.00,0:04:02.80,Default,,0,0,0,,Aren't you sweet?
+Dialogue: 0,0:04:02.88,0:04:04.44,Default,,0,0,0,,You know, you should be careful.
+Dialogue: 0,0:04:04.52,0:04:07.88,Default,,0,0,0,,People have been disappearing in\Nthose woods you were camping in.
+Dialogue: 0,0:04:08.20,0:04:09.80,Default,,0,0,0,,What do you mean, disappearing?
+Dialogue: 0,0:04:10.16,0:04:14.28,Default,,0,0,0,,When the moon turns full,\Npeople walk in
+Dialogue: 0,0:04:14.36,0:04:17.40,Default,,0,0,0,,and they don't come out.
+Dialogue: 0,0:04:17.48,0:04:19.76,Default,,0,0,0,,Who wants more tea?
+Dialogue: 0,0:04:23.56,0:04:26.80,Default,,0,0,0,,Don't worry, you'll all be\Ncompletely safe here.
+Dialogue: 0,0:04:26.88,0:04:31.44,Default,,0,0,0,,Why don't I show you to your rooms,\Nand you can get a good night's rest?
+Dialogue: 0,0:04:41.56,0:04:43.80,Default,,0,0,0,,I know, Momo,\Nthis place is creepy.
+Dialogue: 0,0:04:44.00,0:04:46.24,Default,,0,0,0,,I don't know if I'm\Ngonna be able to fall asleep.
+Dialogue: 0,0:04:55.92,0:04:57.84,Default,,0,0,0,,Wakey-wakey.
+Dialogue: 0,0:04:58.36,0:05:00.56,Default,,0,0,0,,Time to go shopping.
+Dialogue: 0,0:05:10.40,0:05:12.60,Default,,0,0,0,,That Mr. Yao seems to\Nhave a thing for you.
+Dialogue: 0,0:05:12.68,0:05:15.80,Default,,0,0,0,,Maybe we should go back and see if he'll\Ngive us some free komodo sausages.
+Dialogue: 0,0:05:16.36,0:05:19.60,Default,,0,0,0,,You would have me use\Nmy feminine charms
+Dialogue: 0,0:05:19.68,0:05:21.84,Default,,0,0,0,,to take advantage\Nof that poor man?
+Dialogue: 0,0:05:21.92,0:05:25.52,Default,,0,0,0,,I think you and I are\Ngoing to get along swimmingly.
+Dialogue: 0,0:05:25.60,0:05:28.52,Default,,0,0,0,,You won't have any\Nash bananas till next week?
+Dialogue: 0,0:05:29.28,0:05:32.36,Default,,0,0,0,,Well, I have to send the boy\Nto Hing-wa Island to get them,
+Dialogue: 0,0:05:32.44,0:05:33.44,Default,,0,0,0,,and it's a two-day trip.
+Dialogue: 0,0:05:33.52,0:05:36.76,Default,,0,0,0,,Right, tomorrow's\Nthe full moon.
+Dialogue: 0,0:05:36.84,0:05:39.96,Default,,0,0,0,,Exactly, I can't lose another\Ndelivery boy in the woods.
+Dialogue: 0,0:05:40.68,0:05:42.52,Default,,0,0,0,,People disappearing\Nin the woods,
+Dialogue: 0,0:05:42.60,0:05:44.32,Default,,0,0,0,,weird stuff during full moons,
+Dialogue: 0,0:05:44.40,0:05:47.00,Default,,0,0,0,,this just reeks of\Nspirit world shenanigans.
+Dialogue: 0,0:05:47.08,0:05:49.32,Default,,0,0,0,,I bet if we take\Na little walk around town
+Dialogue: 0,0:05:49.40,0:05:52.44,Default,,0,0,0,,we'll find out what these people did to\Nthe environment to make the spirits mad.
+Dialogue: 0,0:05:52.52,0:05:56.44,Default,,0,0,0,,And then you can sew up this little\Nmystery, lickety-split, Avatar-style.
+Dialogue: 0,0:05:56.52,0:05:58.88,Default,,0,0,0,,Helping people,\Nthat's what I do.
+Dialogue: 0,0:05:59.72,0:06:02.88,Default,,0,0,0,,Why don't you all take\Nthose things back to the inn?
+Dialogue: 0,0:06:03.04,0:06:05.16,Default,,0,0,0,,I just have to run\Na couple more errands.
+Dialogue: 0,0:06:05.24,0:06:07.24,Default,,0,0,0,,I'll be back in a little while.
+Dialogue: 0,0:06:07.68,0:06:09.60,Default,,0,0,0,,This is a mysterious,\Nlittle town you have here.
+Dialogue: 0,0:06:10.68,0:06:13.80,Default,,0,0,0,,Mysterious town\Nfor mysterious children.
+Dialogue: 0,0:06:20.72,0:06:22.60,Default,,0,0,0,,That Hama seems a little strange.
+Dialogue: 0,0:06:22.68,0:06:25.12,Default,,0,0,0,,Like she knows something,\Nor she's hiding something.
+Dialogue: 0,0:06:25.20,0:06:26.76,Default,,0,0,0,,That's ridiculous.
+Dialogue: 0,0:06:26.84,0:06:29.76,Default,,0,0,0,,She's a nice woman who took us\Nin and gave us a place to stay.
+Dialogue: 0,0:06:29.84,0:06:31.40,Default,,0,0,0,,She kind of reminds me\Nof gran-gran.
+Dialogue: 0,0:06:31.76,0:06:34.72,Default,,0,0,0,,But what did she mean by that comment\N"mysterious children"?
+Dialogue: 0,0:06:35.00,0:06:36.36,Default,,0,0,0,,Gee, I don't know.
+Dialogue: 0,0:06:36.44,0:06:40.24,Default,,0,0,0,,Maybe because she found four strange kids\Ncamping in the woods at night?
+Dialogue: 0,0:06:40.56,0:06:43.00,Default,,0,0,0,,Isn't that a little mysterious?
+Dialogue: 0,0:06:43.32,0:06:45.56,Default,,0,0,0,,I'm gonna take a look around.
+Dialogue: 0,0:06:48.12,0:06:50.32,Default,,0,0,0,,Sokka, Sokka,\Nwhat are you doing?
+Dialogue: 0,0:06:50.40,0:06:52.68,Default,,0,0,0,,You can't just snoop around\Nsomeone's house.
+Dialogue: 0,0:06:52.76,0:06:53.72,Default,,0,0,0,,It'll be fine.
+Dialogue: 0,0:06:53.80,0:06:56.24,Default,,0,0,0,,She could be home\Nany minute.
+Dialogue: 0,0:06:57.16,0:06:59.60,Default,,0,0,0,,Sokka, you're gonna get us\Nall in trouble.
+Dialogue: 0,0:06:59.68,0:07:01.32,Default,,0,0,0,,And this is just plain rude.
+Dialogue: 0,0:07:01.40,0:07:02.80,Default,,0,0,0,,I'm not finished yet.
+Dialogue: 0,0:07:02.92,0:07:05.32,Default,,0,0,0,,Come on...
+Dialogue: 0,0:07:08.80,0:07:10.88,Default,,0,0,0,,Ok, that's pretty creepy.
+Dialogue: 0,0:07:11.12,0:07:12.88,Default,,0,0,0,,So she's got a hobby.
+Dialogue: 0,0:07:12.96,0:07:14.36,Default,,0,0,0,,There's nothing\Nweird about that.
+Dialogue: 0,0:07:14.44,0:07:16.16,Default,,0,0,0,,Sokka, you've looked enough.
+Dialogue: 0,0:07:16.24,0:07:17.88,Default,,0,0,0,,Hama will be back soon.
+Dialogue: 0,0:07:19.40,0:07:21.40,Default,,0,0,0,,Just an ordinary, puppet-loving\Ninnkeeper?
+Dialogue: 0,0:07:21.48,0:07:23.28,Default,,0,0,0,,Then why does she have\Na locked door up here?
+Dialogue: 0,0:07:23.36,0:07:26.68,Default,,0,0,0,,Probably to keep people like you\Nfrom snooping through her stuff.
+Dialogue: 0,0:07:26.76,0:07:28.80,Default,,0,0,0,,We'll see.
+Dialogue: 0,0:07:28.88,0:07:30.56,Default,,0,0,0,,It's empty except for\Na little chest.
+Dialogue: 0,0:07:30.64,0:07:34.00,Default,,0,0,0,,Maybe it's treasure.
+Dialogue: 0,0:07:34.08,0:07:35.96,Default,,0,0,0,,Sokka, what are you doing?
+Dialogue: 0,0:07:36.04,0:07:37.84,Default,,0,0,0,,You're breaking into\Na private room.
+Dialogue: 0,0:07:37.92,0:07:40.08,Default,,0,0,0,,I have to see what's in there.
+Dialogue: 0,0:07:43.12,0:07:45.52,Default,,0,0,0,,We shouldn't be doing this.
+Dialogue: 0,0:07:46.00,0:07:48.16,Default,,0,0,0,,Maybe there's a key\Nhere somewhere.
+Dialogue: 0,0:07:48.24,0:07:49.92,Default,,0,0,0,,Hand it over.
+Dialogue: 0,0:07:54.44,0:07:56.00,Default,,0,0,0,,Come on, come on.
+Dialogue: 0,0:07:56.08,0:07:58.12,Default,,0,0,0,,This isn't as easy it looks.
+Dialogue: 0,0:07:58.44,0:08:00.12,Default,,0,0,0,,Guys, I don't know\Nabout this.
+Dialogue: 0,0:08:00.20,0:08:02.20,Default,,0,0,0,,This is crazy, I'm leaving.
+Dialogue: 0,0:08:02.28,0:08:04.00,Default,,0,0,0,,Suit yourself, do it, Toph.
+Dialogue: 0,0:08:07.48,0:08:09.68,Default,,0,0,0,,I'll tell you\Nwhat's in the box.
+Dialogue: 0,0:08:24.24,0:08:25.84,Default,,0,0,0,,An old comb?
+Dialogue: 0,0:08:25.92,0:08:28.72,Default,,0,0,0,,It's my greatest treasure.
+Dialogue: 0,0:08:28.80,0:08:33.12,Default,,0,0,0,,It's the last thing I owned from\Ngrowing up in the southern Water tribe.
+Dialogue: 0,0:08:37.60,0:08:39.52,Default,,0,0,0,,You're from the southern\NWater tribe?
+Dialogue: 0,0:08:40.32,0:08:41.60,Default,,0,0,0,,Just like you.
+Dialogue: 0,0:08:41.68,0:08:42.96,Default,,0,0,0,,How did you know?
+Dialogue: 0,0:08:43.04,0:08:45.24,Default,,0,0,0,,I heard you talking\Naround your campfire.
+Dialogue: 0,0:08:45.32,0:08:47.08,Default,,0,0,0,,But why didn't you tell us?
+Dialogue: 0,0:08:47.16,0:08:49.16,Default,,0,0,0,,I wanted to surprise you.
+Dialogue: 0,0:08:49.24,0:08:53.68,Default,,0,0,0,,I bought all this food today so I could\Nfix you a big, Water Tribe dinner.
+Dialogue: 0,0:08:53.92,0:08:56.96,Default,,0,0,0,,Of course, I can't get all\Nthe ingredients I need here, but
+Dialogue: 0,0:08:57.12,0:09:01.08,Default,,0,0,0,,ocean kumquats are a lot like sea prunes,\Nif you stew them long enough.
+Dialogue: 0,0:09:02.32,0:09:03.32,Default,,0,0,0,,Great.
+Dialogue: 0,0:09:03.44,0:09:05.52,Default,,0,0,0,,I knew I felt a bond\Nwith you right away.
+Dialogue: 0,0:09:05.92,0:09:07.52,Default,,0,0,0,,And I knew you were\Nkeeping a secret
+Dialogue: 0,0:09:07.60,0:09:09.36,Default,,0,0,0,,so I guess we're both right.
+Dialogue: 0,0:09:09.44,0:09:12.16,Default,,0,0,0,,But I'm sorry we were\Nsneaking around.
+Dialogue: 0,0:09:12.32,0:09:13.96,Default,,0,0,0,,Apology accepted.
+Dialogue: 0,0:09:14.80,0:09:16.36,Default,,0,0,0,,Now let's get cooking.
+Dialogue: 0,0:09:35.00,0:09:37.28,Default,,0,0,0,,I'd steer clear\Nof the sea prunes.
+Dialogue: 0,0:09:37.40,0:09:39.60,Default,,0,0,0,,I thought they were\Nocean kumquats.
+Dialogue: 0,0:09:39.68,0:09:40.72,Default,,0,0,0,,Close enough.
+Dialogue: 0,0:09:40.84,0:09:43.52,Default,,0,0,0,,Who wants five-flavor soup?
+Dialogue: 0,0:09:48.32,0:09:49.40,Default,,0,0,0,,You're a Waterbender.
+Dialogue: 0,0:09:49.48,0:09:52.08,Default,,0,0,0,,I've never met another\NWaterbender from our tribe.
+Dialogue: 0,0:09:52.16,0:09:55.60,Default,,0,0,0,,That's because the Fire Nation\Nwiped them all out.
+Dialogue: 0,0:09:56.04,0:09:57.56,Default,,0,0,0,,I was the last one.
+Dialogue: 0,0:09:57.80,0:09:59.48,Default,,0,0,0,,So how did you end up out here?
+Dialogue: 0,0:10:00.44,0:10:02.84,Default,,0,0,0,,I was stolen from my home.
+Dialogue: 0,0:10:04.24,0:10:07.68,Default,,0,0,0,,It was over 60 years ago\Nwhen the raids started.
+Dialogue: 0,0:10:33.60,0:10:35.28,Default,,0,0,0,,They came again and again.
+Dialogue: 0,0:10:35.64,0:10:40.04,Default,,0,0,0,,Each time, rounding up more of our\NWaterbenders and taking them captive.
+Dialogue: 0,0:10:44.16,0:10:45.88,Default,,0,0,0,,We did our best to hold them off
+Dialogue: 0,0:10:45.96,0:10:49.80,Default,,0,0,0,,but our numbers dwindled\Nas the raids continued.
+Dialogue: 0,0:10:57.56,0:11:01.00,Default,,0,0,0,,Finally, I, too, was captured.
+Dialogue: 0,0:11:02.52,0:11:04.64,Default,,0,0,0,,I was led away in chains.
+Dialogue: 0,0:11:06.00,0:11:09.84,Default,,0,0,0,,The last Waterbender of\Nthe southern Water Tribe.
+Dialogue: 0,0:11:16.56,0:11:20.20,Default,,0,0,0,,They put us in terrible prisons\Nhere in the Fire Nation.
+Dialogue: 0,0:11:20.52,0:11:23.76,Default,,0,0,0,,I was the only one\Nwho managed to escape.
+Dialogue: 0,0:11:23.84,0:11:25.32,Default,,0,0,0,,How did you get away?
+Dialogue: 0,0:11:25.40,0:11:27.12,Default,,0,0,0,,And why did you stay\Nin the Fire Nation?
+Dialogue: 0,0:11:27.72,0:11:29.12,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:11:29.20,0:11:32.16,Default,,0,0,0,,It's too painful to\Ntalk about anymore.
+Dialogue: 0,0:11:32.24,0:11:34.04,Default,,0,0,0,,We completely understand.
+Dialogue: 0,0:11:34.12,0:11:36.16,Default,,0,0,0,,We lost our mother in a raid.
+Dialogue: 0,0:11:36.48,0:11:38.68,Default,,0,0,0,,You poor things.
+Dialogue: 0,0:11:41.00,0:11:43.40,Default,,0,0,0,,I can't tell you\Nwhat it means to meet you.
+Dialogue: 0,0:11:43.48,0:11:45.80,Default,,0,0,0,,It's an honor, you're a hero.
+Dialogue: 0,0:11:46.16,0:11:49.24,Default,,0,0,0,,I never thought I'd meet\Nanother southern Waterbender.
+Dialogue: 0,0:11:49.48,0:11:51.44,Default,,0,0,0,,I'd like to teach you\Nwhat I know
+Dialogue: 0,0:11:51.52,0:11:54.64,Default,,0,0,0,,so you can carry on the southern tradition\Nwhen I'm gone.
+Dialogue: 0,0:11:55.04,0:11:57.72,Default,,0,0,0,,Yes, yes, of course.
+Dialogue: 0,0:11:58.16,0:12:01.44,Default,,0,0,0,,To learn about my heritage,\Nit would mean everything to me.
+Dialogue: 0,0:12:05.84,0:12:07.80,Default,,0,0,0,,Growing up\Nat the south pole
+Dialogue: 0,0:12:07.88,0:12:12.56,Default,,0,0,0,,Waterbenders are totally at home\Nsurrounded by snow and ice and seas.
+Dialogue: 0,0:12:13.08,0:12:15.48,Default,,0,0,0,,But as you probably\Nnoticed on your travels,
+Dialogue: 0,0:12:15.56,0:12:17.72,Default,,0,0,0,,that isn't the case\Nwherever you go.
+Dialogue: 0,0:12:17.96,0:12:20.20,Default,,0,0,0,,I know, when we were\Nstranded in the desert
+Dialogue: 0,0:12:20.28,0:12:22.84,Default,,0,0,0,,I felt like there was\Nalmost nothing I could do.
+Dialogue: 0,0:12:22.92,0:12:26.76,Default,,0,0,0,,That's why you have to learn to\Ncontrol water wherever it exists.
+Dialogue: 0,0:12:27.04,0:12:29.52,Default,,0,0,0,,I've even used my own\Nsweat for waterbending.
+Dialogue: 0,0:12:29.68,0:12:31.96,Default,,0,0,0,,That's very resourceful, Katara.
+Dialogue: 0,0:12:32.08,0:12:34.36,Default,,0,0,0,,You're thinking like\Na true master.
+Dialogue: 0,0:12:34.44,0:12:37.68,Default,,0,0,0,,But did you know you can even\Npull water out of thin air?
+Dialogue: 0,0:12:41.72,0:12:44.64,Default,,0,0,0,,You've got to\Nkeep an open mind, Katara.
+Dialogue: 0,0:12:45.52,0:12:48.24,Default,,0,0,0,,There's water in places\Nyou never think about.
+Dialogue: 0,0:12:52.64,0:12:55.56,Default,,0,0,0,,This has gotta be the nicest,\Nnatural setting in the Fire Nation.
+Dialogue: 0,0:12:55.88,0:12:58.24,Default,,0,0,0,,I don't see anything that would\Nmake a spirit mad around here.
+Dialogue: 0,0:12:58.52,0:13:01.36,Default,,0,0,0,,Maybe the moon spirit\Njust turned mean.
+Dialogue: 0,0:13:01.72,0:13:04.56,Default,,0,0,0,,The moon spirit is\Na gentle, loving lady.
+Dialogue: 0,0:13:04.64,0:13:06.72,Default,,0,0,0,,She rules the sky\Nwith compassion.
+Dialogue: 0,0:13:06.80,0:13:08.88,Default,,0,0,0,,And... Lunar goodness.
+Dialogue: 0,0:13:10.56,0:13:12.28,Default,,0,0,0,,Excuse me, sir.
+Dialogue: 0,0:13:12.40,0:13:15.32,Default,,0,0,0,,Can you tell us anything about\Nthe spirit that's been stealing people?
+Dialogue: 0,0:13:15.60,0:13:19.60,Default,,0,0,0,,Only one man ever saw it and\Nlived, and that's old man Ding.
+Dialogue: 0,0:13:19.68,0:13:22.04,Default,,0,0,0,,Where does old man Ding live?
+Dialogue: 0,0:13:22.12,0:13:25.24,Default,,0,0,0,,Wow, these flowers\Nare beautiful.
+Dialogue: 0,0:13:25.36,0:13:27.20,Default,,0,0,0,,They're called fire lilies.
+Dialogue: 0,0:13:27.28,0:13:30.12,Default,,0,0,0,,They only bloom\Na few weeks a year
+Dialogue: 0,0:13:30.20,0:13:33.48,Default,,0,0,0,,but they're one of my favorite\Nthings about living here.
+Dialogue: 0,0:13:33.56,0:13:37.24,Default,,0,0,0,,And like all plants, and all\Nliving things, they're filled with water.
+Dialogue: 0,0:13:37.88,0:13:39.96,Default,,0,0,0,,I met a waterbender\Nwho lived in a swamp
+Dialogue: 0,0:13:40.08,0:13:42.48,Default,,0,0,0,,and could control the vines\Nby bending the water inside.
+Dialogue: 0,0:13:43.16,0:13:45.48,Default,,0,0,0,,You can take it even further.
+Dialogue: 0,0:13:52.12,0:13:54.04,Default,,0,0,0,,That was incredible.
+Dialogue: 0,0:13:55.32,0:13:57.32,Default,,0,0,0,,It's a shame about\Nthe lilies, though.
+Dialogue: 0,0:13:57.44,0:13:58.88,Default,,0,0,0,,They're just flowers.
+Dialogue: 0,0:13:59.36,0:14:01.52,Default,,0,0,0,,When you're a waterbender\Nin a strange land
+Dialogue: 0,0:14:01.60,0:14:03.96,Default,,0,0,0,,you do what you must to survive.
+Dialogue: 0,0:14:04.16,0:14:07.48,Default,,0,0,0,,Tonight, I'll teach you the ultimate\Ntechnique of waterbending.
+Dialogue: 0,0:14:07.64,0:14:10.64,Default,,0,0,0,,It can only be done\Nduring the full moon
+Dialogue: 0,0:14:10.72,0:14:12.76,Default,,0,0,0,,when your bending\Nis at its peak.
+Dialogue: 0,0:14:12.92,0:14:14.84,Default,,0,0,0,,But isn't that dangerous?
+Dialogue: 0,0:14:14.96,0:14:17.96,Default,,0,0,0,,I thought people have been disappearing\Naround here during the full moon.
+Dialogue: 0,0:14:18.28,0:14:19.68,Default,,0,0,0,,Katara.
+Dialogue: 0,0:14:19.88,0:14:23.24,Default,,0,0,0,,Two master Waterbenders\Nbeneath a full moon?
+Dialogue: 0,0:14:23.32,0:14:26.04,Default,,0,0,0,,I don't think we have\Nanything to worry about.
+Dialogue: 0,0:14:35.88,0:14:36.84,Default,,0,0,0,,Old man Ding?
+Dialogue: 0,0:14:38.84,0:14:40.08,Default,,0,0,0,,Aw, dad blame it.
+Dialogue: 0,0:14:40.16,0:14:41.28,Default,,0,0,0,,What?
+Dialogue: 0,0:14:41.36,0:14:42.92,Default,,0,0,0,,Can't you see I'm busy?
+Dialogue: 0,0:14:43.00,0:14:45.00,Default,,0,0,0,,Got a full moon rising.
+Dialogue: 0,0:14:45.08,0:14:48.80,Default,,0,0,0,,And why does everyone\Ncall me that, I'm not that old.
+Dialogue: 0,0:14:50.96,0:14:52.32,Default,,0,0,0,,Aww...
+Dialogue: 0,0:14:52.40,0:14:54.28,Default,,0,0,0,,Well, I'm young at heart.
+Dialogue: 0,0:14:57.56,0:15:02.44,Default,,0,0,0,,Not ready to get snapped up\Nby some moon monster, yet, at least.
+Dialogue: 0,0:15:02.52,0:15:04.68,Default,,0,0,0,,We wanted to\Nask you about that.
+Dialogue: 0,0:15:04.76,0:15:06.56,Default,,0,0,0,,Did you get a good look\Nat the spirit that took you?
+Dialogue: 0,0:15:06.64,0:15:08.36,Default,,0,0,0,,Didn't see no spirit.
+Dialogue: 0,0:15:08.44,0:15:10.52,Default,,0,0,0,,Just felt something\Ncome over me.
+Dialogue: 0,0:15:10.60,0:15:12.36,Default,,0,0,0,,Like I was possessed.
+Dialogue: 0,0:15:12.44,0:15:16.28,Default,,0,0,0,,Forced me to start\Nwalking toward the mountain.
+Dialogue: 0,0:15:16.60,0:15:20.00,Default,,0,0,0,,I tried to fight it, but\NI couldn't control my own limbs.
+Dialogue: 0,0:15:20.80,0:15:23.56,Default,,0,0,0,,It just about had me\Ninto a cave up there.
+Dialogue: 0,0:15:23.64,0:15:29.12,Default,,0,0,0,,And I looked up at the moon for what I\Nthought would be my last glimpse of light.
+Dialogue: 0,0:15:30.24,0:15:33.40,Default,,0,0,0,,But then the sun\Nstarted to rise.
+Dialogue: 0,0:15:33.48,0:15:35.68,Default,,0,0,0,,And I got control of\Nmyself again.
+Dialogue: 0,0:15:35.76,0:15:39.04,Default,,0,0,0,,I just high-tailed it away from\Nthat mountain as quick as I could.
+Dialogue: 0,0:15:39.12,0:15:41.60,Default,,0,0,0,,Why would a spirit want to\Ntake people to a mountain?
+Dialogue: 0,0:15:41.68,0:15:42.76,Default,,0,0,0,,No!
+Dialogue: 0,0:15:42.84,0:15:45.16,Default,,0,0,0,,I did hear people screaming\Nunder the mountain.
+Dialogue: 0,0:15:45.24,0:15:47.84,Default,,0,0,0,,The missing villagers\Nmust still be there.
+Dialogue: 0,0:15:59.28,0:16:01.40,Default,,0,0,0,,I can hear them,\Nthey're this way.
+Dialogue: 0,0:16:05.60,0:16:08.72,Default,,0,0,0,,Can you feel the power\Nthe full moon brings?
+Dialogue: 0,0:16:11.16,0:16:15.20,Default,,0,0,0,,For generations, it has blessed\NWaterbenders with its glow.
+Dialogue: 0,0:16:15.28,0:16:18.56,Default,,0,0,0,,Allowing us to do\Nincredible things.
+Dialogue: 0,0:16:20.64,0:16:23.48,Default,,0,0,0,,I've never felt more alive.
+Dialogue: 0,0:16:27.96,0:16:29.24,Default,,0,0,0,,This is the place.
+Dialogue: 0,0:16:29.32,0:16:31.20,Default,,0,0,0,,I can't see\Nanything down there.
+Dialogue: 0,0:16:31.28,0:16:33.20,Default,,0,0,0,,That's why you have me,\Nlet's go.
+Dialogue: 0,0:16:46.24,0:16:48.04,Default,,0,0,0,,We're saved.
+Dialogue: 0,0:16:48.12,0:16:52.44,Default,,0,0,0,,I didn't know that spirits made prisons\Nlike this, who brought you here?
+Dialogue: 0,0:16:52.52,0:16:53.92,Default,,0,0,0,,It was no spirit.
+Dialogue: 0,0:16:54.00,0:16:55.56,Default,,0,0,0,,It was a witch.
+Dialogue: 0,0:16:55.64,0:16:57.56,Default,,0,0,0,,A witch, what do you mean?
+Dialogue: 0,0:16:57.64,0:17:00.44,Default,,0,0,0,,She seems like\Na normal old woman.
+Dialogue: 0,0:17:00.52,0:17:04.00,Default,,0,0,0,,But she controls people\Nlike some dark puppetmaster.
+Dialogue: 0,0:17:04.08,0:17:05.44,Default,,0,0,0,,Hama.
+Dialogue: 0,0:17:05.52,0:17:07.48,Default,,0,0,0,,Yes, the innkeeper.
+Dialogue: 0,0:17:07.56,0:17:10.16,Default,,0,0,0,,I knew there was something\Ncreepy about her.
+Dialogue: 0,0:17:10.32,0:17:11.72,Default,,0,0,0,,We have to stop Hama.
+Dialogue: 0,0:17:11.80,0:17:15.00,Default,,0,0,0,,I'll get these people\Nout of here, you go.
+Dialogue: 0,0:17:19.92,0:17:21.64,Default,,0,0,0,,What I'm about to show you
+Dialogue: 0,0:17:21.72,0:17:24.92,Default,,0,0,0,,I discovered in that\Nwretched, Fire Nation prison.
+Dialogue: 0,0:17:26.00,0:17:29.56,Default,,0,0,0,,The guards were always careful\Nto keep any water away from us.
+Dialogue: 0,0:17:29.80,0:17:33.76,Default,,0,0,0,,They piped in dry air, and had us\Nsuspended away from the ground.
+Dialogue: 0,0:17:34.32,0:17:35.96,Default,,0,0,0,,Before giving us any water,
+Dialogue: 0,0:17:36.04,0:17:39.28,Default,,0,0,0,,they would bind our hands and feet\Nso we couldn't bend.
+Dialogue: 0,0:17:39.36,0:17:43.08,Default,,0,0,0,,Any sign of trouble\Nwas met with cruel retribution.
+Dialogue: 0,0:17:43.92,0:17:48.16,Default,,0,0,0,,And yet, each month, I felt the full moon\Nenriching me with its energy.
+Dialogue: 0,0:17:48.60,0:17:51.84,Default,,0,0,0,,There had to be something\NI could do to escape.
+Dialogue: 0,0:17:52.00,0:17:56.48,Default,,0,0,0,,Then I realized that where\Nthere is life, there is water.
+Dialogue: 0,0:17:56.76,0:17:59.96,Default,,0,0,0,,The rats that scurried across\Nthe floor of my cage
+Dialogue: 0,0:18:00.04,0:18:03.24,Default,,0,0,0,,were nothing more than\Nskins filled with liquid.
+Dialogue: 0,0:18:03.32,0:18:08.00,Default,,0,0,0,,And I passed years developing the skills\Nthat would lead to my escape.
+Dialogue: 0,0:18:09.00,0:18:10.92,Default,,0,0,0,,Bloodbending.
+Dialogue: 0,0:18:11.36,0:18:14.04,Default,,0,0,0,,Controlling the water\Nin another body.
+Dialogue: 0,0:18:14.12,0:18:16.96,Default,,0,0,0,,Enforcing your own will\Nover theirs.
+Dialogue: 0,0:18:17.52,0:18:22.44,Default,,0,0,0,,Once I had mastered the rats,\NI was ready for the men.
+Dialogue: 0,0:18:28.76,0:18:30.92,Default,,0,0,0,,And during the next\Nfull moon,
+Dialogue: 0,0:18:31.00,0:18:33.68,Default,,0,0,0,,I walked free for\Nthe first time in decades.
+Dialogue: 0,0:18:34.96,0:18:39.04,Default,,0,0,0,,My cell unlocked by the very\Nguards assigned to keep me in.
+Dialogue: 0,0:18:40.00,0:18:44.24,Default,,0,0,0,,Once you perfect this technique,\Nyou can control anything.
+Dialogue: 0,0:18:44.32,0:18:46.64,Default,,0,0,0,,Or anyone.
+Dialogue: 0,0:18:46.72,0:18:50.36,Default,,0,0,0,,But to reach inside someone\Nand control them?
+Dialogue: 0,0:18:50.68,0:18:53.24,Default,,0,0,0,,I don't know if I want\Nthat kind of power.
+Dialogue: 0,0:18:53.32,0:18:55.76,Default,,0,0,0,,The choice is not yours.
+Dialogue: 0,0:18:55.84,0:18:57.60,Default,,0,0,0,,The power exists.
+Dialogue: 0,0:18:57.96,0:19:02.00,Default,,0,0,0,,And it's your duty to use the gifts\Nyou've been given to win this war.
+Dialogue: 0,0:19:02.08,0:19:07.24,Default,,0,0,0,,Katara, they tried to wipe us out,\Nour entire culture, your mother.
+Dialogue: 0,0:19:07.32,0:19:08.60,Default,,0,0,0,,I know.
+Dialogue: 0,0:19:08.76,0:19:12.08,Default,,0,0,0,,Then you should understand\Nwhat I'm talking about.
+Dialogue: 0,0:19:12.16,0:19:15.16,Default,,0,0,0,,We're the last Waterbenders\Nof the southern tribe.
+Dialogue: 0,0:19:15.24,0:19:18.24,Default,,0,0,0,,We have to fight these people\Nwhenever we can.
+Dialogue: 0,0:19:18.32,0:19:21.52,Default,,0,0,0,,Wherever they are,\Nwith any means necessary.
+Dialogue: 0,0:19:22.48,0:19:23.80,Default,,0,0,0,,It's you.
+Dialogue: 0,0:19:23.88,0:19:27.08,Default,,0,0,0,,You're the one who's making people\Ndisappear during the full moons.
+Dialogue: 0,0:19:27.48,0:19:30.28,Default,,0,0,0,,They threw me in prison to rot
+Dialogue: 0,0:19:30.36,0:19:32.60,Default,,0,0,0,,along with\Nmy brothers and sisters.
+Dialogue: 0,0:19:32.68,0:19:34.20,Default,,0,0,0,,They deserve the same.
+Dialogue: 0,0:19:34.56,0:19:36.48,Default,,0,0,0,,You must carry on my work.
+Dialogue: 0,0:19:36.56,0:19:38.88,Default,,0,0,0,,I won't, I won't\Nuse bloodbending
+Dialogue: 0,0:19:38.96,0:19:41.56,Default,,0,0,0,,and I won't allow you\Nto keep terrorizing this town.
+Dialogue: 0,0:19:45.64,0:19:49.40,Default,,0,0,0,,You should have learned the technique\Nbefore you turned against me.
+Dialogue: 0,0:19:49.48,0:19:52.64,Default,,0,0,0,,It's impossible to fight\Nyour way out of my grip.
+Dialogue: 0,0:19:52.76,0:19:57.12,Default,,0,0,0,,I control every muscle,\Nevery vein in your body.
+Dialogue: 0,0:20:09.60,0:20:11.28,Default,,0,0,0,,Stop, please.
+Dialogue: 0,0:20:28.76,0:20:31.72,Default,,0,0,0,,You're not the only one\Nwho draws power from the moon.
+Dialogue: 0,0:20:31.84,0:20:34.52,Default,,0,0,0,,My bending is more powerful\Nthan yours, Hama.
+Dialogue: 0,0:20:34.60,0:20:37.68,Default,,0,0,0,,Your technique is useless on me.
+Dialogue: 0,0:21:01.12,0:21:02.72,Default,,0,0,0,,We know what you've\Nbeen doing, Hama.
+Dialogue: 0,0:21:03.04,0:21:04.76,Default,,0,0,0,,Give up, you're outnumbered.
+Dialogue: 0,0:21:05.32,0:21:06.80,Default,,0,0,0,,No.
+Dialogue: 0,0:21:07.56,0:21:10.24,Default,,0,0,0,,You've outnumbered yourselves.
+Dialogue: 0,0:21:19.12,0:21:20.56,Default,,0,0,0,,Katara, look out!
+Dialogue: 0,0:21:22.72,0:21:25.24,Default,,0,0,0,,It's like my brain\Nhas a mind of its own.
+Dialogue: 0,0:21:25.40,0:21:27.36,Default,,0,0,0,,Stop it, arm, stop it!
+Dialogue: 0,0:21:30.24,0:21:31.92,Default,,0,0,0,,This feels weird.
+Dialogue: 0,0:21:34.76,0:21:36.52,Default,,0,0,0,,I'm sorry, Aang.
+Dialogue: 0,0:21:36.60,0:21:38.12,Default,,0,0,0,,It's ok.
+Dialogue: 0,0:21:45.28,0:21:47.68,Default,,0,0,0,,Don't hurt your friends, Katara.
+Dialogue: 0,0:21:47.76,0:21:50.20,Default,,0,0,0,,And don't let them\Nhurt each other.
+Dialogue: 0,0:21:52.52,0:21:53.76,Default,,0,0,0,,No!
+Dialogue: 0,0:22:14.76,0:22:17.44,Default,,0,0,0,,You're going to be\Nlocked away forever.
+Dialogue: 0,0:22:17.52,0:22:19.72,Default,,0,0,0,,My work is done.
+Dialogue: 0,0:22:20.52,0:22:22.80,Default,,0,0,0,,Congratulations, Katara.
+Dialogue: 0,0:22:23.40,0:22:25.52,Default,,0,0,0,,You're a bloodbender.
